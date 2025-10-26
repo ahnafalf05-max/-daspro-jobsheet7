@@ -10,7 +10,7 @@ public class ForMultiples1 {
         int counter = 0;
 
         
-        for (int i = 1; i <= 50; i++) {
+        for (int i=1; i <= 50; i++) {
             if (i % multiple == 0) {
                 sum = sum + i;
                 counter++;
